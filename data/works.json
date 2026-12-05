@@ -1,0 +1,25 @@
+{
+  "_howto": "制作物を足すときは items に1件追加するだけ。category は video / article / ip。image は img/works/ に置いたファイル。",
+  "categories": [
+    { "id": "video",   "label": "動画",   "sub": "YouTube Shorts" },
+    { "id": "article", "label": "記事",   "sub": "note" },
+    { "id": "ip",      "label": "IPキャラクター", "sub": "Instagram" }
+  ],
+  "items": [
+    { "category": "video", "title": "口パクは、音から作る", "note": "AIアニメの口パクを合わせる順番", "image": "img/works/yt-c0T6aEJYOfM.jpg", "url": "https://www.youtube.com/shorts/c0T6aEJYOfM" },
+    { "category": "video", "title": "『AIは、前の話を覚えている』", "note": "AIの記憶のしくみを1分で", "image": "img/works/yt-44XzI3vDJMc.jpg", "url": "https://www.youtube.com/shorts/44XzI3vDJMc" },
+    { "category": "video", "title": "AI動画は、長く回して切り出さない", "note": "使う尺だけを最初に決める", "image": "img/works/yt-WPxFsiHh8x8.jpg", "url": "https://www.youtube.com/shorts/WPxFsiHh8x8" },
+    { "category": "video", "title": "AIが急に話を忘れる理由", "note": "「記憶の机」コンテキスト入門", "image": "img/works/yt-_6q1H8mJhZo.jpg", "url": "https://www.youtube.com/shorts/_6q1H8mJhZo" },
+    { "category": "video", "title": "カメラの動きは、1カットに1つだけ", "note": "AI動画のカメラワークの原則", "image": "img/works/yt-_e-s5Yjy8os.jpg", "url": "https://www.youtube.com/shorts/_e-s5Yjy8os" },
+    { "category": "video", "title": "元絵は、レイヤーに分けておく", "note": "カット間の一貫性を保つ下ごしらえ", "image": "img/works/yt-piKNNyJ1Wh8.jpg", "url": "https://www.youtube.com/shorts/piKNNyJ1Wh8" },
+
+    { "category": "article", "title": "21分のAIアニメを、2週間で1人で作るということ。", "note": "1,225回生成・85本採用の制作講演レポート", "image": "img/works/note-n06854364a750.jpg", "url": "https://note.com/fuukanoo/n/n06854364a750" },
+    { "category": "article", "title": "AI動画の口パクがズレる3つの理由", "note": "音から作る、が先", "image": "img/works/note-nb2bab9b0f0d5.jpg", "url": "https://note.com/fuukanoo/n/nb2bab9b0f0d5" },
+    { "category": "article", "title": "AIアニメは\"ガチャ\"を設計する", "note": "低解像度で数を回す量産運用ノート", "image": "img/works/note-neb8363558d7c.jpg", "url": "https://note.com/fuukanoo/n/neb8363558d7c" },
+    { "category": "article", "title": "Shortsの音声に、8秒の無音があった", "note": "公開前の品質チェックの記録", "image": "img/works/note-n14652c9819d4.png", "url": "https://note.com/fuukanoo/n/n14652c9819d4" },
+    { "category": "article", "title": "100億回再生のAIアニメ『万妖図録伝』に、5つの疑問をぶつけた", "note": "中国AI漫劇を調べた", "image": "img/works/note-n0c8c2a75b935.jpg", "url": "https://note.com/fuukanoo/n/n0c8c2a75b935" },
+    { "category": "article", "title": "97KBまで膨らんだAGENTS.mdを、3つに分けた話", "note": "入口・知識・状態でAIエージェントを整理", "image": "img/works/note-nb3d09ab05318.png", "url": "https://note.com/fuukanoo/n/nb3d09ab05318" },
+
+    { "category": "ip", "title": "ぽよんとなかまたち", "note": "オリジナルIP。手描き風のなかまたち", "image": "img/brand/ig-poyon.jpg", "url": "https://www.instagram.com/poyon__official/" }
+  ]
+}
