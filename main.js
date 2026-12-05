@@ -8,8 +8,15 @@ fetch('data/works.json').then(r => r.json()).then(d => {
     const sec = document.createElement('section');
     sec.className = 'cat';
     sec.innerHTML = `<h2>${esc(c.label)}<small>${esc(c.sub)}</small></h2><div class="grid ${esc(c.id)}">` +
-      items.map(i => `<a class="card" href="${esc(i.url)}" target="_blank" rel="noopener" data-goatcounter-click="work-${esc(c.id)}" data-goatcounter-title="${esc(i.title)}"><div class="ph"><img src="${esc(i.image)}" alt="" loading="lazy"></div><div class="tx"><b>${esc(i.title)}</b><span>${esc(i.note)}</span></div></a>`).join('') +
+      items.map(i => `<a class="card" href="${esc(i.url)}" target="_blank" rel="noopener" data-gc="work-${esc(c.id)}" data-gc-title="${esc(i.title)}"><div class="ph"><img src="${esc(i.image)}" alt="" loading="lazy"></div><div class="tx"><b>${esc(i.title)}</b><span>${esc(i.note)}</span></div></a>`).join('') +
       `</div>`;
     root.appendChild(sec);
   }
+});
+
+// 動的に追加したカードのクリックを GoatCounter のイベントとして送る
+document.addEventListener('click', e => {
+  const a = e.target.closest('a.card');
+  if (!a || !window.goatcounter || !window.goatcounter.count) return;
+  window.goatcounter.count({ path: a.dataset.gc + ':' + a.getAttribute('href'), title: a.dataset.gcTitle, event: true });
 });

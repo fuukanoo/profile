@@ -45,3 +45,4 @@ h1{font-size:28px;margin:8px 0 4px;letter-spacing:.02em}
 .lk b{display:block;color:var(--ink);font-size:15px}
 footer{text-align:center;color:var(--mute);font-size:12px;margin-top:48px}
 @media (max-width:480px){main{padding-top:36px}.grid{grid-template-columns:1fr}.grid.video{grid-template-columns:repeat(2,1fr);gap:10px}.grid.ip{grid-template-columns:repeat(2,1fr)}}
+.video .card img{transform:scale(1.34)} /* hqdefault の上下黒帯を除く */
